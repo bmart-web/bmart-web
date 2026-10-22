@@ -1,76 +1,210 @@
+
 ---
 import "../styles/global.css";
 
 interface Props {
-	title: string;
-	description: string;
+  title: string;
+  description: string;
+  keywords?: string;
+  image?: string;
+  structuredData?: Record<string, unknown>;
 }
 
-const { title, description } = Astro.props;
+const {
+  title,
+  description,
+  keywords = "ciberseguridad Ecuador, Sophos Ecuador, CCTV Ecuador, desarrollo software Ecuador, APIs Ecuador, inteligencia artificial Ecuador, protección de datos Ecuador, BMART",
+  image = "/og-image.png",
+  structuredData
+} = Astro.props;
+
+const siteUrl = "https://bmart.com.ec";
+
+// URL canónica sin parámetros de seguimiento.
+const canonicalUrl = new URL(
+  Astro.url.pathname,
+  siteUrl
+).href;
+
+// Imagen absoluta para redes sociales.
+const socialImage = new URL(image, siteUrl).href;
+
+// Datos generales de BMART IT Services.
+const businessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${siteUrl}/#business`,
+  name: "BMART",
+  url: siteUrl,
+  areaServed: {
+    "@type": "Country",
+    name: "Ecuador"
+  },
+  description:
+    "BMART ofrece soluciones tecnológicas en Ecuador: software, hardware, CCTV, ciberseguridad Sophos, redes, integraciones API, inteligencia artificial y protección de datos personales.",
+  serviceType: [
+    "Software y hardware para ofimática",
+    "Mantenimiento de equipos",
+    "Cámaras de seguridad CCTV",
+    "Cámaras de conteo de personas",
+    "Ciberseguridad Sophos",
+    "Desarrollo de software e integraciones API",
+    "Implementación de redes",
+    "Consultoría en protección de datos personales",
+    "Consultoría en inteligencia artificial",
+    "Automatización de atención al cliente por WhatsApp"
+  ]
+};
+
+const schema = structuredData
+  ? [businessSchema, structuredData]
+  : businessSchema;
 ---
 
 <!doctype html>
 <html lang="es">
-	<head>
-		<meta charset="UTF-8" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-		<meta name="viewport" content="width=device-width" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="apple-touch-icon" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-		<title>{title}</title>
+    <!-- IDENTIDAD -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg"
+    />
 
-		<meta name="description" content={description} />
-		<link rel="canonical" href={Astro.url.href} />
-<meta name="keywords" content="ciberseguridad Ecuador, Sophos Ecuador, CCTV Ecuador, desarrollo software Ecuador, APIs Ecuador, inteligencia artificial Ecuador, protección de datos Ecuador, BMART" />
-<meta name="author" content="BMART" />
+    <link
+      rel="apple-touch-icon"
+      href="/favicon.svg"
+    />
 
-<meta property="og:title" content={title} />
-<meta property="og:description" content={description} />
-<meta property="og:type" content="website" />
-<meta property="og:image" content="/og-image.png" />
-<meta property="og:url" content="https://bmart.com.ec" />
+    <meta name="generator" content={Astro.generator} />
 
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content={title} />
-<meta name="twitter:description" content={description} />
-<meta name="twitter:image" content="/og-image.png" />
+    <!-- FUENTES -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
 
-		<script type="application/ld+json" set:html={JSON.stringify({
-	"@context": "https://schema.org",
-	"@type": "LocalBusiness",
-	"name": "BMART",
-	"url": "https://bmart.com.ec",
-	"areaServed": "Ecuador",
-	"description": "BMART ofrece soluciones tecnológicas en Ecuador: software, hardware, CCTV, ciberseguridad Sophos, redes, integraciones API, inteligencia artificial y protección de datos personales.",
-	"serviceType": [
-		"Software y hardware para ofimática",
-		"Mantenimiento de equipos",
-		"Cámaras de seguridad CCTV",
-		"Cámaras de conteo de personas",
-		"Ciberseguridad Sophos",
-		"Desarrollo de software e integraciones API",
-		"Implementación de redes",
-		"Consultoría en protección de datos personales",
-		"Consultoría en inteligencia artificial"
-	]
-})} />
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VGLC9FGNYW"></script>
-<script is:inline>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
 
-  gtag('config', 'G-VGLC9FGNYW');
-</script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
 
-	</head>
+    <!-- SEO PRINCIPAL -->
+    <title>{title}</title>
 
-	<body>
-		<slot />
-	</body>
+    <meta
+      name="description"
+      content={description}
+    />
+
+    <meta
+      name="keywords"
+      content={keywords}
+    />
+
+    <meta
+      name="author"
+      content="BMART"
+    />
+
+    <link
+      rel="canonical"
+      href={canonicalUrl}
+    />
+
+    <!-- OPEN GRAPH -->
+    <meta
+      property="og:site_name"
+      content="BMART IT Services"
+    />
+
+    <meta
+      property="og:locale"
+      content="es_EC"
+    />
+
+    <meta
+      property="og:title"
+      content={title}
+    />
+
+    <meta
+      property="og:description"
+      content={description}
+    />
+
+    <meta
+      property="og:type"
+      content="website"
+    />
+
+    <meta
+      property="og:image"
+      content={socialImage}
+    />
+
+    <meta
+      property="og:url"
+      content={canonicalUrl}
+    />
+
+    <!-- TWITTER / X -->
+    <meta
+      name="twitter:card"
+      content="summary_large_image"
+    />
+
+    <meta
+      name="twitter:title"
+      content={title}
+    />
+
+    <meta
+      name="twitter:description"
+      content={description}
+    />
+
+    <meta
+      name="twitter:image"
+      content={socialImage}
+    />
+
+    <!-- DATOS ESTRUCTURADOS -->
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(schema)}
+    />
+
+    <!-- GOOGLE ANALYTICS -->
+    <script
+      is:inline
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-VGLC9FGNYW"
+    ></script>
+
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      gtag("js", new Date());
+
+      gtag("config", "G-VGLC9FGNYW");
+    </script>
+  </head>
+
+  <body>
+    <slot />
+  </body>
 </html>

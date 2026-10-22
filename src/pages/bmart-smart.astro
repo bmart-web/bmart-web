@@ -1,0 +1,1551 @@
+
+
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+
+const whatsapp =
+  "https://wa.me/593958978699?text=Hola%20BMART%2C%20quiero%20una%20demostraci%C3%B3n%20de%20BMART%20Smart";
+
+const seoTitle =
+  "Automatización de WhatsApp para Empresas | BMART Smart";
+
+const seoDescription =
+  "Automatiza la atención al cliente por WhatsApp con BMART Smart. Gestiona consultas, solicitudes de citas y mensajes para tu empresa en Ecuador.";
+
+const seoKeywords =
+  "automatización de WhatsApp Ecuador, asistente virtual WhatsApp, WhatsApp para empresas Ecuador, atención al cliente automatizada, chatbot empresarial Ecuador, BMART Smart";
+
+const smartServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://bmart.com.ec/bmart-smart/#service",
+  name: "BMART Smart",
+  serviceType: "Automatización de atención al cliente por WhatsApp",
+  description: seoDescription,
+  url: "https://bmart.com.ec/bmart-smart/",
+  provider: {
+    "@id": "https://bmart.com.ec/#business"
+  },
+  areaServed: {
+    "@type": "Country",
+    name: "Ecuador"
+  },
+  audience: {
+    "@type": "BusinessAudience",
+    audienceType: "Empresas y organizaciones"
+  },
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Funcionalidades de BMART Smart",
+    itemListElement: [
+      {
+        "@type": "OfferCatalog",
+        name: "Atención automatizada por WhatsApp"
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "Recepción de solicitudes de citas"
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "Información de productos y servicios"
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "Derivación de conversaciones a asesores"
+      }
+    ]
+  }
+};
+
+const features = [
+  {
+    icon: "💬",
+    title: "Atención automatizada",
+    description:
+      "Responde consultas frecuentes, informa sobre tus servicios y orienta a tus clientes desde WhatsApp."
+  },
+  {
+    icon: "📅",
+    title: "Gestión de citas",
+    description:
+      "Facilita solicitudes de citas, cambios de horario y confirmaciones según el flujo configurado."
+  },
+  {
+    icon: "📋",
+    title: "Catálogos e información",
+    description:
+      "Comparte información de productos, servicios, documentos, enlaces y materiales comerciales."
+  },
+  {
+    icon: "🤝",
+    title: "Atención personalizada",
+    description:
+      "Registra solicitudes y facilita la derivación de conversaciones a un asesor humano."
+  },
+  {
+    icon: "🕒",
+    title: "Disponibilidad 24/7",
+    description:
+      "Permite recibir consultas y solicitudes automáticamente, incluso fuera del horario de oficina."
+  },
+  {
+    icon: "⚙️",
+    title: "Adaptable a tu empresa",
+    description:
+      "Personaliza menús, respuestas y procesos según las necesidades de tu organización."
+  }
+];
+
+const sectors = [
+  {
+    icon: "🏥",
+    title: "Clínicas y consultorios",
+    description: "Consultas de servicios, horarios y solicitudes de citas."
+  },
+  {
+    icon: "🛍️",
+    title: "Comercios",
+    description: "Información de productos, disponibilidad y atención comercial."
+  },
+  {
+    icon: "🏢",
+    title: "Empresas de servicios",
+    description: "Consultas, solicitudes, seguimiento y derivación a asesores."
+  },
+  {
+    icon: "🎓",
+    title: "Centros educativos",
+    description: "Información de programas, inscripciones y atención a interesados."
+  }
+];
+
+const faqs = [
+  {
+    question: "¿Qué es BMART Smart?",
+    answer:
+      "BMART Smart es una solución de automatización de atención por WhatsApp que permite responder consultas, compartir información y gestionar solicitudes mediante conversaciones configuradas para tu negocio."
+  },
+  {
+    question: "¿Se puede personalizar para mi empresa?",
+    answer:
+      "Sí. Los mensajes, menús, respuestas y flujos de conversación pueden adaptarse a los servicios y procesos de atención de tu organización."
+  },
+  {
+    question: "¿BMART Smart puede ayudar a gestionar citas?",
+    answer:
+      "Sí. Puede recibir solicitudes de citas, recopilar información y facilitar la coordinación de horarios. Las confirmaciones y funciones específicas dependen de la configuración implementada."
+  },
+  {
+    question: "¿Qué sucede si un cliente necesita hablar con una persona?",
+    answer:
+      "El asistente puede facilitar la derivación de una conversación a un asesor humano, según el proceso de atención definido por tu empresa."
+  },
+  {
+    question: "¿Puede recibir consultas fuera del horario comercial?",
+    answer:
+      "Sí. Los flujos automatizados pueden recibir mensajes y solicitudes fuera del horario de oficina, ayudando a mantener un canal de atención disponible para tus clientes."
+  },
+  {
+    question: "¿Cómo puedo solicitar una demostración?",
+    answer:
+      "Puedes comunicarte con BMART IT Services mediante los botones de WhatsApp de esta página para consultar cómo BMART Smart podría adaptarse a tu negocio."
+  }
+];
+---
+
+
+<Layout
+  title={seoTitle}
+  description={seoDescription}
+  keywords={seoKeywords}
+  structuredData={smartServiceSchema}
+>
+  <Header />
+
+  <main class="bsmart-page">
+
+    <!-- HERO PRINCIPAL -->
+    <section class="bsmart-hero">
+      <div class="bsmart-container">
+
+        <div class="bsmart-content">
+          <p class="bsmart-eyebrow">
+            AUTOMATIZACIÓN INTELIGENTE PARA EMPRESAS
+          </p>
+
+          <h1>
+            BMART Smart:
+            <span>tu asistente inteligente para WhatsApp</span>
+          </h1>
+
+          <p class="bsmart-description">
+            Automatiza la atención de tus clientes, responde
+            consultas, comparte información y facilita la
+            coordinación de citas mediante WhatsApp.
+          </p>
+
+          <p class="bsmart-description">
+            Convierte WhatsApp en un canal de atención más
+            eficiente, organizado y disponible para tus clientes.
+          </p>
+
+          <div class="bsmart-actions">
+            <a
+              class="bsmart-primary"
+              href={whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Solicitar demostración
+            </a>
+
+            <a class="bsmart-secondary" href="#funcionalidades">
+              Conocer funciones
+            </a>
+          </div>
+        </div>
+
+        <!-- TELÉFONO ANIMADO -->
+        <div class="bsmart-visual">
+          <div class="bsmart-phone">
+            <div class="bsmart-screen">
+
+              <div class="bsmart-speaker"></div>
+
+              <div class="bsmart-chat-header">
+                <div class="bsmart-avatar">B</div>
+                <div>
+                  <strong>BMART Smart</strong>
+                  <small>Asistente virtual</small>
+                </div>
+              </div>
+
+              <div
+                class="bsmart-chat-body"
+                id="bsmart-chat"
+                aria-label="Demostración ilustrativa de conversación automatizada"
+              >
+                <div class="bsmart-message bsmart-received">
+                  👋 ¡Hola! Bienvenido.
+                  <p>¿Cómo puedo ayudarte?</p>
+                </div>
+              </div>
+
+              <div
+                class="bsmart-typing"
+                id="bsmart-typing"
+                aria-hidden="true"
+              >
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="bsmart-chat-input">
+                <span>Escribe un mensaje...</span>
+                <span>➤</span>
+              </div>
+
+            </div>
+          </div>
+
+          <p class="bsmart-caption">
+            Ejemplo ilustrativo de una conversación automatizada
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FUNCIONALIDADES -->
+    <section class="bsmart-section bsmart-features" id="funcionalidades">
+      <div class="bsmart-section-container">
+
+        <div class="bsmart-section-heading">
+          <p class="bsmart-section-label">
+            SOLUCIONES INTELIGENTES PARA TU NEGOCIO
+          </p>
+
+          <h2>Mucho más que responder mensajes</h2>
+
+          <p>
+            Transforma WhatsApp en una herramienta de atención,
+            organización y crecimiento empresarial.
+          </p>
+        </div>
+
+        <div class="bsmart-features-grid">
+          {features.map((feature) => (
+            <article class="bsmart-feature-card">
+              <div class="bsmart-feature-icon" aria-hidden="true">
+                {feature.icon}
+              </div>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </article>
+          ))}
+        </div>
+
+        <div class="bsmart-section-action">
+          <a
+            class="bsmart-primary"
+            href={whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Solicitar demostración
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="bsmart-section bsmart-process" id="como-funciona">
+      <div class="bsmart-section-container">
+
+        <div class="bsmart-section-heading">
+          <p class="bsmart-section-label">
+            IMPLEMENTACIÓN SENCILLA
+          </p>
+
+          <h2>¿Cómo funciona BMART Smart?</h2>
+
+          <p>
+            Una solución configurada según las necesidades
+            de atención y los procesos de tu empresa.
+          </p>
+        </div>
+
+        <div class="bsmart-steps">
+          <article class="bsmart-step">
+            <div class="bsmart-step-number">01</div>
+            <h3>Analizamos tu negocio</h3>
+            <p>
+              Identificamos las consultas frecuentes, servicios
+              y procesos que deseas automatizar.
+            </p>
+          </article>
+
+          <article class="bsmart-step">
+            <div class="bsmart-step-number">02</div>
+            <h3>Configuramos el asistente</h3>
+            <p>
+              Personalizamos los mensajes, opciones de atención
+              y flujos de conversación.
+            </p>
+          </article>
+
+          <article class="bsmart-step">
+            <div class="bsmart-step-number">03</div>
+            <h3>Comienzas a atender mejor</h3>
+            <p>
+              El asistente ayuda a responder consultas
+              y organizar solicitudes desde WhatsApp.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTORES -->
+    <section class="bsmart-section bsmart-industries">
+      <div class="bsmart-section-container">
+
+        <div class="bsmart-section-heading">
+          <p class="bsmart-section-label">
+            UNA SOLUCIÓN PARA DIFERENTES NEGOCIOS
+          </p>
+
+          <h2>BMART Smart se adapta a tu sector</h2>
+
+          <p>
+            Personalizamos la experiencia de atención según
+            los servicios y necesidades de cada empresa.
+          </p>
+        </div>
+
+        <div class="bsmart-industries-grid">
+          {sectors.map((sector) => (
+            <article class="bsmart-industry-card">
+              <div class="bsmart-industry-icon" aria-hidden="true">
+                {sector.icon}
+              </div>
+              <h3>{sector.title}</h3>
+              <p>{sector.description}</p>
+            </article>
+          ))}
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section
+      class="bsmart-section bsmart-faq"
+      id="preguntas-frecuentes"
+      aria-labelledby="bsmart-faq-title"
+    >
+      <div class="bsmart-section-container">
+
+        <div class="bsmart-section-heading">
+          <p class="bsmart-section-label">
+            RESOLVEMOS TUS DUDAS
+          </p>
+
+          <h2 id="bsmart-faq-title">
+            Preguntas frecuentes
+          </h2>
+
+          <p>
+            Conoce más sobre el funcionamiento de BMART Smart
+            y cómo puede adaptarse a tu empresa.
+          </p>
+        </div>
+
+        <div class="bsmart-faq-list">
+          {faqs.map((faq, index) => (
+            <details
+              class="bsmart-faq-item"
+              name="bsmart-faq-group"
+              open={index === 0}
+            >
+              <summary class="bsmart-faq-question">
+                <span>{faq.question}</span>
+
+                <span
+                  class="bsmart-faq-chevron"
+                  aria-hidden="true"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </span>
+              </summary>
+
+              <div class="bsmart-faq-answer">
+                <p>{faq.answer}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+
+        <div class="bsmart-faq-help">
+          <p>¿Tienes alguna pregunta adicional?</p>
+
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Conversar con BMART
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="bsmart-final-section">
+      <div class="bsmart-final-content">
+
+        <p class="bsmart-final-eyebrow">
+          IMPULSA TU ATENCIÓN AL CLIENTE
+        </p>
+
+        <h2>
+          Haz que WhatsApp trabaje para tu empresa
+        </h2>
+
+        <p>
+          Descubre cómo BMART Smart puede ayudarte a
+          automatizar consultas, organizar solicitudes
+          y ofrecer una experiencia de atención más eficiente.
+        </p>
+
+        <a
+          class="bsmart-final-button"
+          href={whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Solicitar una demostración
+          <span aria-hidden="true">↗</span>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+</Layout>
+
+<script>
+  function initBsmartAnimation() {
+    const chat = document.getElementById("bsmart-chat");
+    const typing = document.getElementById("bsmart-typing");
+
+    if (!chat || !typing) return;
+
+    if (chat.dataset.initialized === "true") return;
+    chat.dataset.initialized = "true";
+
+    const messages = [
+      {
+        type: "received",
+        html: `
+          👋 ¡Hola! Bienvenido.
+          <p>Soy tu asistente virtual.</p>
+          <p>¿Cómo puedo ayudarte?</p>
+          <p>
+            1️⃣ Consultar servicios<br>
+            2️⃣ Agendar una cita<br>
+            3️⃣ Hablar con un asesor
+          </p>
+        `,
+        delay: 650
+      },
+      {
+        type: "sent",
+        html: "2",
+        delay: 1900
+      },
+      {
+        type: "received",
+        html: `
+          📅 <strong>Agendar una cita</strong>
+          <p>¡Perfecto! Te ayudaré a gestionar tu reserva.</p>
+        `,
+        delay: 1500
+      },
+      {
+        type: "sent",
+        html: "Mañana a las 11:00",
+        delay: 2100
+      },
+      {
+        type: "received",
+        html: `
+          ✅ <strong>Solicitud registrada</strong>
+          <p>
+            Hemos recibido tu solicitud.
+            Te ayudaremos a confirmar la disponibilidad.
+          </p>
+        `,
+        delay: 1700
+      }
+    ];
+
+    const motionQuery = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    );
+
+    let timer: number | undefined;
+    let index = 0;
+    let disposed = false;
+
+    function clearTimer() {
+      if (timer !== undefined) {
+        window.clearTimeout(timer);
+        timer = undefined;
+      }
+    }
+
+    function addMessage(message: (typeof messages)[number]) {
+      const bubble = document.createElement("div");
+
+      bubble.className =
+        `bsmart-message bsmart-${message.type}`;
+
+      bubble.innerHTML = message.html;
+      chat!.appendChild(bubble);
+      chat!.scrollTop = chat!.scrollHeight;
+    }
+
+    function showNext() {
+      if (disposed || document.hidden || motionQuery.matches) return;
+
+      if (index >= messages.length) {
+        typing!.classList.remove("is-visible");
+
+        timer = window.setTimeout(() => {
+          chat!.replaceChildren();
+          index = 0;
+          showNext();
+        }, 5000);
+
+        return;
+      }
+
+      const message = messages[index];
+
+      if (message.type === "received" && index !== 0) {
+        typing!.classList.add("is-visible");
+      } else {
+        typing!.classList.remove("is-visible");
+      }
+
+      timer = window.setTimeout(() => {
+        if (disposed || document.hidden) return;
+
+        typing!.classList.remove("is-visible");
+        addMessage(message);
+        index++;
+        showNext();
+      }, message.delay);
+    }
+
+    function startAnimation() {
+      clearTimer();
+      chat!.replaceChildren();
+      typing!.classList.remove("is-visible");
+      index = 0;
+
+      if (motionQuery.matches) {
+        messages.forEach(addMessage);
+      } else if (!document.hidden) {
+        showNext();
+      }
+    }
+
+    function handleVisibility() {
+      if (document.hidden) {
+        clearTimer();
+        typing!.classList.remove("is-visible");
+      } else {
+        startAnimation();
+      }
+    }
+
+    function cleanup() {
+      disposed = true;
+      clearTimer();
+
+      document.removeEventListener(
+        "visibilitychange",
+        handleVisibility
+      );
+
+      motionQuery.removeEventListener(
+        "change",
+        startAnimation
+      );
+
+      document.removeEventListener(
+        "astro:before-swap",
+        cleanup
+      );
+    }
+
+    document.addEventListener(
+      "visibilitychange",
+      handleVisibility
+    );
+
+    motionQuery.addEventListener(
+      "change",
+      startAnimation
+    );
+
+    document.addEventListener(
+      "astro:before-swap",
+      cleanup
+    );
+
+    startAnimation();
+  }
+
+  initBsmartAnimation();
+
+  document.addEventListener(
+    "astro:page-load",
+    initBsmartAnimation
+  );
+</script>
+
+<style is:global>
+  /* ESTILOS EXCLUSIVOS DE BMART SMART */
+
+  .bsmart-page,
+  .bsmart-page *,
+  .bsmart-page *::before,
+  .bsmart-page *::after {
+    box-sizing: border-box;
+  }
+
+  .bsmart-page {
+    width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+
+  /* HERO */
+
+  .bsmart-page .bsmart-hero {
+    width: 100%;
+    padding: 65px 24px;
+    background:
+      radial-gradient(
+        circle at 90% 15%,
+        rgba(49,112,245,.13),
+        transparent 40%
+      ),
+      linear-gradient(135deg,#eef5ff,#f8fbff);
+  }
+
+  .bsmart-page .bsmart-container {
+    max-width: 1250px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns:
+      minmax(0,1.2fr) minmax(0,.8fr);
+    align-items: center;
+    gap: 55px;
+  }
+
+  .bsmart-page .bsmart-content {
+    min-width: 0;
+  }
+
+  .bsmart-page .bsmart-eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #425674;
+    margin: 0 0 22px;
+  }
+
+  .bsmart-page .bsmart-content h1 {
+    font-size: clamp(32px,3.2vw,49px);
+    line-height: 1.16;
+    letter-spacing: -1.3px;
+    font-weight: 800;
+    color: #172234;
+    margin: 0 0 24px;
+  }
+
+  .bsmart-page .bsmart-content h1 span {
+    color: #2457c5;
+  }
+
+  .bsmart-page .bsmart-description {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #526078;
+    max-width: 590px;
+    margin: 0 0 15px;
+  }
+
+  /* BOTONES */
+
+  .bsmart-page .bsmart-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+  }
+
+  .bsmart-page .bsmart-primary,
+  .bsmart-page .bsmart-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 23px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: transform .25s ease;
+  }
+
+  .bsmart-page .bsmart-primary {
+    background: linear-gradient(120deg,#236bea,#10a5e8);
+    color: #fff;
+    box-shadow: 0 12px 25px rgba(35,107,234,.2);
+  }
+
+  .bsmart-page .bsmart-secondary {
+    background: #fff;
+    color: #34445c;
+    border: 1px solid #dce5f2;
+  }
+
+  .bsmart-page .bsmart-primary:hover,
+  .bsmart-page .bsmart-secondary:hover {
+    transform: translateY(-2px);
+  }
+
+  /* TELÉFONO */
+
+  .bsmart-page .bsmart-visual {
+    width: 100%;
+    min-width: 0;
+    min-height: 590px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    align-self: center;
+  }
+
+  .bsmart-page .bsmart-phone {
+    flex: 0 0 auto;
+    width: 320px;
+    max-width: 100%;
+    padding: 9px;
+    margin: 0;
+    background: #172234;
+    border: 3px solid #34445c;
+    border-radius: 37px;
+    box-shadow: 0 25px 65px rgba(0,35,90,.22);
+  }
+
+  .bsmart-page .bsmart-screen {
+    width: 100%;
+    padding: 13px;
+    background: #e8f3ed;
+    color: #172234;
+    border-radius: 27px;
+    overflow: hidden;
+  }
+
+  .bsmart-page .bsmart-speaker {
+    width: 70px;
+    height: 6px;
+    margin: 0 auto 18px;
+    background: #172234;
+    border-radius: 20px;
+  }
+
+  .bsmart-page .bsmart-chat-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #cbded4;
+  }
+
+  .bsmart-page .bsmart-avatar {
+    flex: 0 0 37px;
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    background: #087f5b;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .bsmart-page .bsmart-chat-header strong {
+    display: block;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .bsmart-page .bsmart-chat-header small {
+    display: block;
+    font-size: 11px;
+    color: #087f5b;
+    margin-top: 2px;
+  }
+
+  /* ANIMACIÓN ESTABLE */
+
+  .bsmart-page .bsmart-chat-body {
+    height: 390px;
+    min-height: 390px;
+    max-height: 390px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    padding: 20px 0;
+    scrollbar-width: none;
+  }
+
+  .bsmart-page .bsmart-chat-body::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bsmart-page .bsmart-message {
+    flex-shrink: 0;
+    width: fit-content;
+    max-width: 92%;
+    padding: 11px;
+    border-radius: 11px;
+    font-size: 12px;
+    line-height: 1.55;
+    overflow-wrap: break-word;
+    box-shadow: 0 2px 5px rgba(0,0,0,.05);
+    animation: bsmart-appear .35s ease both;
+  }
+
+  .bsmart-page .bsmart-message p {
+    margin: 6px 0 0;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+  }
+
+  .bsmart-page .bsmart-received {
+    background: #fff;
+    align-self: flex-start;
+  }
+
+  .bsmart-page .bsmart-sent {
+    background: #d0f6d7;
+    align-self: flex-end;
+    min-width: 40px;
+    text-align: center;
+  }
+
+  @keyframes bsmart-appear {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .bsmart-page .bsmart-typing {
+    height: 24px;
+    min-height: 24px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    opacity: 0;
+  }
+
+  .bsmart-page .bsmart-typing.is-visible {
+    opacity: 1;
+  }
+
+  .bsmart-page .bsmart-typing span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #087f5b;
+    animation: bsmart-bounce 1s infinite alternate;
+  }
+
+  .bsmart-page .bsmart-typing span:nth-child(2) {
+    animation-delay: .2s;
+  }
+
+  .bsmart-page .bsmart-typing span:nth-child(3) {
+    animation-delay: .4s;
+  }
+
+  @keyframes bsmart-bounce {
+    from {
+      opacity: .3;
+      transform: translateY(2px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(-2px);
+    }
+  }
+
+  .bsmart-page .bsmart-chat-input {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 13px;
+    background: #fff;
+    border-radius: 25px;
+    font-size: 11px;
+    color: #82908a;
+  }
+
+  .bsmart-page .bsmart-chat-input span:last-child {
+    color: #087f5b;
+  }
+
+  .bsmart-page .bsmart-caption {
+    max-width: 320px;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #64748b;
+    text-align: center;
+  }
+
+  /* SECCIONES GENERALES */
+
+  .bsmart-page .bsmart-section {
+    padding: 85px 24px;
+  }
+
+  .bsmart-page .bsmart-section-container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .bsmart-page .bsmart-section-heading {
+    max-width: 720px;
+    margin: 0 auto 45px;
+    text-align: center;
+  }
+
+  .bsmart-page .bsmart-section-label {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #2457c5;
+    margin: 0 0 14px;
+  }
+
+  .bsmart-page .bsmart-section-heading h2 {
+    font-size: clamp(28px,3vw,40px);
+    line-height: 1.2;
+    letter-spacing: -.7px;
+    color: #172234;
+    margin: 0 0 17px;
+  }
+
+  .bsmart-page .bsmart-section-heading > p:last-child {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #526078;
+    margin: 0;
+  }
+
+  /* FUNCIONALIDADES */
+
+  .bsmart-page .bsmart-features {
+    background: #fff;
+  }
+
+  .bsmart-page .bsmart-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 22px;
+  }
+
+  .bsmart-page .bsmart-feature-card {
+    padding: 30px 27px;
+    border: 1px solid #e1e9f5;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(15,40,85,.04);
+    transition: transform .25s,box-shadow .25s;
+  }
+
+  .bsmart-page .bsmart-feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(15,40,85,.1);
+  }
+
+  .bsmart-page .bsmart-feature-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    background: #edf4ff;
+    font-size: 26px;
+  }
+
+  .bsmart-page .bsmart-feature-card h3 {
+    font-size: 19px;
+    line-height: 1.35;
+    color: #172234;
+    margin: 0 0 12px;
+  }
+
+  .bsmart-page .bsmart-feature-card p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #526078;
+    margin: 0;
+  }
+
+  .bsmart-page .bsmart-section-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 38px;
+  }
+
+  /* CÓMO FUNCIONA */
+
+  .bsmart-page .bsmart-process {
+    background: #f3f7fd;
+  }
+
+  .bsmart-page .bsmart-steps {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 24px;
+  }
+
+  .bsmart-page .bsmart-step {
+    background: #fff;
+    padding: 34px 28px;
+    border-radius: 18px;
+    border: 1px solid #e2eaf6;
+  }
+
+  .bsmart-page .bsmart-step-number {
+    font-size: 35px;
+    font-weight: 800;
+    color: #2457c5;
+    margin-bottom: 20px;
+  }
+
+  .bsmart-page .bsmart-step h3 {
+    font-size: 19px;
+    color: #172234;
+    margin: 0 0 13px;
+  }
+
+  .bsmart-page .bsmart-step p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #526078;
+    margin: 0;
+  }
+
+  /* SECTORES */
+
+  .bsmart-page .bsmart-industries {
+    background: #fff;
+  }
+
+  .bsmart-page .bsmart-industries-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 20px;
+  }
+
+  .bsmart-page .bsmart-industry-card {
+    padding: 28px 23px;
+    background: #f7faff;
+    border: 1px solid #e1e9f5;
+    border-radius: 17px;
+  }
+
+  .bsmart-page .bsmart-industry-icon {
+    font-size: 31px;
+    margin-bottom: 20px;
+  }
+
+  .bsmart-page .bsmart-industry-card h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: #172234;
+    margin: 0 0 12px;
+  }
+
+  .bsmart-page .bsmart-industry-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #526078;
+    margin: 0;
+  }
+
+  /* PREGUNTAS FRECUENTES */
+
+  .bsmart-page .bsmart-faq {
+    background: linear-gradient(
+      180deg,
+      #f4f8ff 0%,
+      #edf4ff 100%
+    );
+  }
+
+  .bsmart-page .bsmart-faq-list {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .bsmart-page .bsmart-faq-item {
+    background: #fff;
+    border: 1px solid #dfe8f5;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(16,43,91,.035);
+  }
+
+  .bsmart-page .bsmart-faq-item[open] {
+    border-color: #bcd1f2;
+    box-shadow: 0 12px 28px rgba(16,43,91,.07);
+  }
+
+  .bsmart-page .bsmart-faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 23px 25px;
+    cursor: pointer;
+    list-style: none;
+    color: #172234;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 700;
+  }
+
+  .bsmart-page .bsmart-faq-question::-webkit-details-marker {
+    display: none;
+  }
+
+  .bsmart-page .bsmart-faq-question::marker {
+    content: "";
+  }
+
+  .bsmart-page .bsmart-faq-question:hover {
+    color: #2457c5;
+  }
+
+  .bsmart-page .bsmart-faq-question:focus-visible {
+    outline: 3px solid #78a7ff;
+    outline-offset: -4px;
+    border-radius: 12px;
+  }
+
+  .bsmart-page .bsmart-faq-chevron {
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #edf4ff;
+    color: #2457c5;
+    transition: transform .25s ease,background .25s ease;
+  }
+
+  .bsmart-page .bsmart-faq-item[open] .bsmart-faq-chevron {
+    transform: rotate(180deg);
+    background: #dceaff;
+  }
+
+  .bsmart-page .bsmart-faq-answer {
+    padding: 0 25px 24px;
+  }
+
+  .bsmart-page .bsmart-faq-answer p {
+    max-width: 740px;
+    margin: 0;
+    padding-top: 17px;
+    border-top: 1px solid #edf1f7;
+    color: #526078;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .bsmart-page .bsmart-faq-help {
+    margin: 34px auto 0;
+    text-align: center;
+  }
+
+  .bsmart-page .bsmart-faq-help p {
+    margin: 0 0 12px;
+    color: #526078;
+    font-size: 15px;
+  }
+
+  .bsmart-page .bsmart-faq-help a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #2457c5;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  .bsmart-page .bsmart-faq-help a:hover {
+    text-decoration: underline;
+  }
+
+  /* CTA FINAL */
+
+  .bsmart-page .bsmart-final-section {
+    padding: 85px 24px;
+    background: linear-gradient(125deg,#102b5b,#2054aa);
+  }
+
+  .bsmart-page .bsmart-final-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .bsmart-page .bsmart-final-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #b9d5ff;
+    margin: 0 0 18px;
+  }
+
+  .bsmart-page .bsmart-final-content h2 {
+    font-size: clamp(30px,3.5vw,44px);
+    line-height: 1.2;
+    color: #fff;
+    margin: 0 0 20px;
+  }
+
+  .bsmart-page .bsmart-final-content > p:not(.bsmart-final-eyebrow) {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e1ecff;
+    margin: 0 auto 32px;
+    max-width: 650px;
+  }
+
+  .bsmart-page .bsmart-final-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 25px;
+    border-radius: 12px;
+    background: #fff;
+    color: #17428b;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform .25s;
+  }
+
+  .bsmart-page .bsmart-final-button:hover {
+    transform: translateY(-3px);
+  }
+
+  /* TABLET */
+
+  @media (max-width: 900px) {
+    .bsmart-page .bsmart-container {
+      grid-template-columns: minmax(0,1fr);
+      gap: 40px;
+    }
+
+    .bsmart-page .bsmart-visual {
+      min-height: 0;
+    }
+
+    .bsmart-page .bsmart-features-grid,
+    .bsmart-page .bsmart-industries-grid {
+      grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .bsmart-page .bsmart-steps {
+      grid-template-columns: 1fr;
+    }
+
+    .bsmart-page .bsmart-step {
+      padding: 26px;
+    }
+  }
+
+  /* MÓVIL */
+
+  @media (max-width: 600px) {
+    .bsmart-page .bsmart-hero {
+      padding: 36px 20px 50px;
+    }
+
+    .bsmart-page .bsmart-container {
+      gap: 30px;
+    }
+
+    .bsmart-page .bsmart-eyebrow {
+      font-size: 10px;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .bsmart-page .bsmart-content h1 {
+      font-size: clamp(29px,8vw,37px);
+      line-height: 1.18;
+      letter-spacing: -.8px;
+      margin-bottom: 20px;
+    }
+
+    .bsmart-page .bsmart-description {
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .bsmart-page .bsmart-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .bsmart-page .bsmart-primary,
+    .bsmart-page .bsmart-secondary {
+      width: 100%;
+      font-size: 14px;
+      padding: 14px 18px;
+    }
+
+    .bsmart-page .bsmart-phone {
+      width: 300px;
+      max-width: 100%;
+    }
+
+    .bsmart-page .bsmart-chat-body {
+      height: 365px;
+      min-height: 365px;
+      max-height: 365px;
+    }
+
+    .bsmart-page .bsmart-section {
+      padding: 60px 20px;
+    }
+
+    .bsmart-page .bsmart-section-heading {
+      margin-bottom: 30px;
+    }
+
+    .bsmart-page .bsmart-section-heading h2 {
+      font-size: 27px;
+      line-height: 1.25;
+    }
+
+    .bsmart-page .bsmart-section-heading > p:last-child {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .bsmart-page .bsmart-section-label {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .bsmart-page .bsmart-features-grid,
+    .bsmart-page .bsmart-industries-grid,
+    .bsmart-page .bsmart-steps {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .bsmart-page .bsmart-feature-card,
+    .bsmart-page .bsmart-industry-card,
+    .bsmart-page .bsmart-step {
+      padding: 23px 21px;
+    }
+
+    .bsmart-page .bsmart-feature-icon {
+      width: 48px;
+      height: 48px;
+      font-size: 23px;
+      margin-bottom: 15px;
+    }
+
+    .bsmart-page .bsmart-feature-card h3,
+    .bsmart-page .bsmart-step h3 {
+      font-size: 18px;
+    }
+
+    .bsmart-page .bsmart-section-action .bsmart-primary {
+      max-width: 360px;
+    }
+
+    /* FAQ MÓVIL */
+
+    .bsmart-page .bsmart-faq-list {
+      gap: 11px;
+    }
+
+    .bsmart-page .bsmart-faq-item {
+      border-radius: 13px;
+    }
+
+    .bsmart-page .bsmart-faq-question {
+      padding: 18px 17px;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .bsmart-page .bsmart-faq-chevron {
+      flex-basis: 30px;
+      width: 30px;
+      height: 30px;
+    }
+
+    .bsmart-page .bsmart-faq-answer {
+      padding: 0 17px 19px;
+    }
+
+    .bsmart-page .bsmart-faq-answer p {
+      padding-top: 14px;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .bsmart-page .bsmart-faq-help {
+      margin-top: 28px;
+    }
+
+    .bsmart-page .bsmart-final-section {
+      padding: 65px 20px;
+    }
+
+    .bsmart-page .bsmart-final-content h2 {
+      font-size: 29px;
+    }
+
+    .bsmart-page .bsmart-final-content > p:not(.bsmart-final-eyebrow) {
+      font-size: 14px;
+    }
+
+    .bsmart-page .bsmart-final-button {
+      width: 100%;
+      max-width: 360px;
+      font-size: 14px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bsmart-page .bsmart-message,
+    .bsmart-page .bsmart-typing span {
+      animation: none;
+    }
+
+    .bsmart-page .bsmart-primary,
+    .bsmart-page .bsmart-secondary,
+    .bsmart-page .bsmart-final-button,
+    .bsmart-page .bsmart-feature-card,
+    .bsmart-page .bsmart-faq-chevron {
+      transition: none;
+    }
+  }
+</style>
